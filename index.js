@@ -65,6 +65,8 @@ app.use(cors({
     "http://localhost:5173",
     "http://localhost:5174",
     "https://your-frontend.onrender.com", // ← replace with your actual frontend URL
+    "https://ondemand-backend-o30w.onrender.com/", // ← replace with your actual frontend URL
+
   ],
   credentials: true,
   methods: ["GET", "POST", "PUT", "DELETE"],
